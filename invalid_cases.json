@@ -1,0 +1,42 @@
+
+[
+  {
+    "name": "invalid_category",
+    "raw": {
+      "category": "sports",
+      "reply": "Contact the sports office.",
+      "needs_official_source": false
+    }
+  },
+  {
+    "name": "empty_reply",
+    "raw": {
+      "category": "fees",
+      "reply": "",
+      "needs_official_source": true
+    }
+  },
+  {
+    "name": "missing_key",
+    "raw": {
+      "category": "laboratory",
+      "reply": "Contact the lab."
+    }
+  },
+  {
+    "name": "wrong_boolean",
+    "raw": {
+      "category": "admissions",
+      "reply": "Check the portal.",
+      "needs_official_source": "yes"
+    }
+  },
+  {
+    "name": "malformed_json",
+    "raw_text": "{category: fees}"
+  },
+  {
+    "name": "empty_output",
+    "raw_text": " "
+  }
+]

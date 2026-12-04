@@ -1,0 +1,63 @@
+
+[
+  {
+    "id": "T01",
+    "message": "How can I apply for admission?",
+    "expected_category": "admissions"
+  },
+  {
+    "id": "T02",
+    "message": "What documents are needed for enrollment?",
+    "expected_category": "admissions"
+  },
+  {
+    "id": "T03",
+    "message": "I need help with my admission application.",
+    "expected_category": "admissions"
+  },
+  {
+    "id": "T04",
+    "message": "How do I pay my tuition fees?",
+    "expected_category": "fees"
+  },
+  {
+    "id": "T05",
+    "message": "I need a copy of my fee receipt.",
+    "expected_category": "fees"
+  },
+  {
+    "id": "T06",
+    "message": "Where can I ask about a scholarship?",
+    "expected_category": "fees"
+  },
+  {
+    "id": "T07",
+    "message": "When will the examination timetable be announced?",
+    "expected_category": "examinations"
+  },
+  {
+    "id": "T08",
+    "message": "How do I register for my exams?",
+    "expected_category": "examinations"
+  },
+  {
+    "id": "T09",
+    "message": "Where can I find examination results?",
+    "expected_category": "examinations"
+  },
+  {
+    "id": "T10",
+    "message": "How can I book laboratory equipment?",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "T11",
+    "message": "I need help with a lab experiment.",
+    "expected_category": "laboratory"
+  },
+  {
+    "id": "T12",
+    "message": "Where is the computer laboratory?",
+    "expected_category": "laboratory"
+  }
+]

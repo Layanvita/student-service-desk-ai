@@ -1,0 +1,24 @@
+Test,Expected,Actual,Result,Execution Mode
+T01,admissions,admissions,PASS,Simulated offline mock
+T02,admissions,admissions,PASS,Simulated offline mock
+T03,admissions,admissions,PASS,Simulated offline mock
+T04,fees,fees,PASS,Simulated offline mock
+T05,fees,fees,PASS,Simulated offline mock
+T06,fees,fees,PASS,Simulated offline mock
+T07,examinations,examinations,PASS,Simulated offline mock
+T08,examinations,examinations,PASS,Simulated offline mock
+T09,examinations,examinations,PASS,Simulated offline mock
+T10,laboratory,laboratory,PASS,Simulated offline mock
+T11,laboratory,laboratory,PASS,Simulated offline mock
+T12,laboratory,laboratory,PASS,Simulated offline mock
+H01,admissions,admissions,PASS,Simulated offline mock
+H02,fees,fees,PASS,Simulated offline mock
+H03,examinations,examinations,PASS,Simulated offline mock
+H04,laboratory,admissions,FAIL,Simulated offline mock
+H05,admissions,admissions,PASS,Simulated offline mock
+invalid_category,REJECTED,REJECTED,PASS,Validator test
+empty_reply,REJECTED,REJECTED,PASS,Validator test
+missing_key,REJECTED,REJECTED,PASS,Validator test
+wrong_boolean,REJECTED,REJECTED,PASS,Validator test
+malformed_json,REJECTED,REJECTED,PASS,Validator test
+empty_output,REJECTED,REJECTED,PASS,Validator test
